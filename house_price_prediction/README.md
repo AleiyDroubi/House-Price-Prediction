@@ -124,30 +124,3 @@ pip install -r requirements.txt
 # Run Streamlit app
 cd app
 streamlit run app.py
-
-📝 License
-
-MIT License
-👤 Author
-
-Aleiy Droubi
-https://github.com/AleiyDroubi
-
-https://www.linkedin.com/in/aleiydroubi/
-
-⭐ Acknowledgments
-
-    California Housing dataset from Scikit-learn
-
-    LightGBM for efficient gradient boosting
-
-    Streamlit for easy app deployment
-
-text
-
-
----
-
-### One Sentence Summary
-
-**The README includes project overview, repository structure, EDA, feature engineering, model performance, hyperparameters, SHAP explainability, quick start, and deployment instructions.**
